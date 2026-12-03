@@ -1,0 +1,5 @@
+outs:
+- md5: 7873f2c253513c0455796614b227eca1
+  size: 652
+  hash: md5
+  path: ejecuciones_2026-01.csv.age

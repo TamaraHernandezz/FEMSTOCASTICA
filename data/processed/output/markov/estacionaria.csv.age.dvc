@@ -1,0 +1,5 @@
+outs:
+- md5: b868d72e9399857ac19127c10c796750
+  size: 3303
+  hash: md5
+  path: estacionaria.csv.age

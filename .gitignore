@@ -52,3 +52,11 @@ Thumbs.db
 ## sí deben trackearse con DVC
 !data/raw/*.age
 !data/processed/*.age
+## Datos del reto FEMSA: en claro NUNCA se suben (solo los .age vía DVC)
+data/**/*.xlsx
+data/**/*.csv
+data/**/*.zip
+*.zip
+
+## Tablero con datos incrustados (se sube solo el .pbit)
+*.pbix

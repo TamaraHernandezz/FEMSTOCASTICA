@@ -1,0 +1,5 @@
+outs:
+- md5: 981303c9f4b785ad7bde62499de1ab41
+  size: 1380
+  hash: md5
+  path: propiedades.csv.age

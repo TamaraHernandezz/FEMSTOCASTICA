@@ -1,0 +1,5 @@
+outs:
+- md5: fc019bcd12cf4339cbd82040471c1c87
+  size: 485
+  hash: md5
+  path: resumen.csv.age

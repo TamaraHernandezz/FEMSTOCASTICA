@@ -1,0 +1,5 @@
+outs:
+- md5: 0ad433eb6809a27f43158b8ca79db2e0
+  size: 3615597
+  hash: md5
+  path: predicciones_sku.csv.age

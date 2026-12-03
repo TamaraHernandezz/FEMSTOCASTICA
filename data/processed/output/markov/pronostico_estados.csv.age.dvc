@@ -1,0 +1,5 @@
+outs:
+- md5: 62fe0a435a76c4c2e9e973c37f9cd4cf
+  size: 19128
+  hash: md5
+  path: pronostico_estados.csv.age

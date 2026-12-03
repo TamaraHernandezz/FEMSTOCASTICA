@@ -14,6 +14,8 @@ modelo de cadenas de Markov para anticipar qué productos llegarán a alerta roj
 
 El tablero de Power BI se incluye como plantilla `.pbit` (sin datos) y se conecta a `data/processed/output/`.
 
+> **¿Eres usuario de FEMSA?** La guía paso a paso para operar la herramienta cada mes está en [`GUIA_DE_USO.md`](GUIA_DE_USO.md).
+
 > Los datos de FEMSA son confidenciales y **no** forman parte de este repositorio.
 
 ---

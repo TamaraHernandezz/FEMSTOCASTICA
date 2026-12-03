@@ -1,0 +1,5 @@
+outs:
+- md5: 7becfec63bdc52b94dd5197c7e19bf2e
+  size: 250751
+  hash: md5
+  path: transiciones.csv.age

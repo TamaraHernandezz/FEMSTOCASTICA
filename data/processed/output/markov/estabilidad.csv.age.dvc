@@ -1,0 +1,5 @@
+outs:
+- md5: 3dda47ff778e5eab05512c56f04c345c
+  size: 6565
+  hash: md5
+  path: estabilidad.csv.age
